@@ -3,13 +3,13 @@
 
 # Core Framework
 langgraph==0.2.45
-langchain==0.3.7
+langchain==0.2.8
 langchain-core==0.2.43
-langchain-community==0.3.5
+langchain-community==0.2.7
 langchain-ollama==0.1.0
 
 # Vector Database & Embeddings (LOCAL)
-faiss-cpu==1.8.0
+faiss-cpu==1.9.0.post1
 sentence-transformers>=2.2.2
 # Use faiss-gpu==1.7.4 for GPU support
 
@@ -33,5 +33,5 @@ requests==2.32.3
 
 # Type Hints and Pydantic (compatible versions)
 typing-extensions==4.12.2
-pydantic==2.7.4
-pydantic-core==2.18.4
+pydantic>=2.8.0
+pydantic-core>=2.20.0
